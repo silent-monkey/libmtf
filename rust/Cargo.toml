@@ -1,0 +1,11 @@
+[package]
+name = "mtf-tool"
+version = "0.1.0"
+edition = "2021"
+description = "MTF waveform file tool"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+hexdump = "0.1"
+zerocopy = { version = "0.8.48", features = ["derive"] }
